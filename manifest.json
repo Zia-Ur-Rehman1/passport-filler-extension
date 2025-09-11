@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Pak Passport Autofill",
+  "version": "1.0",
+  "description": "Extracts data from Pakistani passport image and auto-fills forms.",
+"permissions": ["scripting", "storage", "tabs"],
+"host_permissions": ["<all_urls>", "file://*/*"],
+  "action": {
+  "default_title": "Pak Passport Autofill"
+},
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["upload.html", "upload.js", "style.css"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ] 
+}

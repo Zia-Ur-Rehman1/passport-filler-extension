@@ -1,0 +1,56 @@
+# Ignore bundler config
+/.bundle
+
+# Ignore default SQLite database
+/db/*.sqlite3
+/db/*.sqlite3-journal
+
+# Ignore all logfiles and tempfiles.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore pidfiles, storage, and cache.
+/storage/*
+!/storage/.keep
+/public/assets
+.byebug_history
+
+# Ignore master key for decrypting credentials and more.
+/config/master.key
+/config/credentials.yml.enc
+
+# Ignore node/yarn/npm related stuff
+/node_modules
+/yarn-error.log
+/npm-debug.log
+/package-lock.json
+/pnpm-lock.yaml
+
+# Ignore coverage reports
+/coverage
+
+# Ignore system files
+*.swp
+*.bak
+*.tmp
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Ignore uploads in development
+/storage/*
+/public/uploads
+
+# Ignore environment files
+.env
+.env.*

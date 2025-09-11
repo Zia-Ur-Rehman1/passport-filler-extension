@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Upload Passport Image</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h3>Upload Passport Image</h3>
+  <div id="dropArea" class="drop-area">
+    <p>Drop image(s) here or click to select</p>
+    <input type="file" id="imageUpload" accept="image/*" multiple style="display:none;" />
+  </div>
+  <div id="preview"></div>
+  <button id="extractBtn" disabled>Extract & Fill</button>
+  <button id="closeBtn">Close</button>
+  <script src="upload.js"></script>
+</body>
+</html>
